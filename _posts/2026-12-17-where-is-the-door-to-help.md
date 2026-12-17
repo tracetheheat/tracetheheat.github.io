@@ -1,0 +1,62 @@
+---
+layout: post
+title: "Where Is the Door to Help?"
+date: 2026-12-17
+categories: ['GeographiesOfRecovery']
+description: "Researchers know where addiction is concentrated, but rarely where treatment is. First numbers on addiction treatment access in Poland from the Geographies of Recovery project."
+image: /images/post-2-cover.jpg
+---
+
+*Addiction research tells us where the problem is. It rarely tells us where the help is.*
+
+{% include image.html url="/images/post-2-cover.jpg" href="https://unsplash.com/photos/KBuWjEVavM8" caption="Photo: Lan Gao on Unsplash" alt="A door ajar in a dark room, with warm light coming through the gap" align="center" %}
+
+Researchers know a lot about addiction. They have mapped who develops it, which substances are involved, and what pushes people toward treatment or keeps them away. They also know where substance use is concentrated. Since 2011, European cities have been testing their sewage for drug residues. The 2025 round covered 115 cities in 25 countries and found marked differences in what is used where, with amphetamine loads highest in the north and centre of Europe<sup id="cite-1-1" class="cite"><a href="#ref-1">1</a></sup>. Much less is known about where treatment is and whether the people who need it can realistically reach it. Even the EU's drugs agency concedes that limited data still prevents a rigorous European-level analysis of how much opioid treatment is provided and with what capacity<sup id="cite-2-1" class="cite"><a href="#ref-2">2</a></sup>.
+
+<!--more-->
+
+A country can know, down to the municipality, where drug and alcohol use is highest, and still have almost no idea whether someone in that municipality can get treatment without travelling for hours. Epidemiology shows where the problem is. In Czechia, the national monitoring centre<sup id="cite-3-1" class="cite"><a href="#ref-3">3</a></sup> estimates high-risk drug use region by region every year. In 2023 the rate ranged from 13.6 people per 1,000 inhabitants aged 15 to 64 in Prague and 12.4 in the Ústí region to 2.5 in the Pardubice region, a fivefold difference within one small country. A study<sup id="cite-4-1" class="cite"><a href="#ref-4">4</a></sup> of alcohol-related mortality across 1,179 districts in Belarus, Lithuania, Poland and Russia found hot spots across eastern and central Poland, while southern Poland had some of the lowest levels in the whole region.
+
+Public health researchers go a step further and count how many people with a disorder get any help at all. Across the EU, about 60% of people with high-risk opioid use are in opioid agonist treatment<sup id="cite-2-2" class="cite"><a href="#ref-2">2</a></sup>. Psychologists and psychiatrists ask why the rest stay away, and the answers range from stigma to administrative hurdles. In the Baltic states, the EU drugs agency found in 2025 that exactly these barriers were keeping people out of treatment<sup id="cite-2-3" class="cite"><a href="#ref-2">2</a></sup>. None of this says where the door to help is, or whether it is open. Policy built on half the picture can end up funding awareness campaigns and prevention programmes in places that have nowhere to send people once they decide to seek help.
+
+## First Numbers from Poland
+
+My research project addresses this gap. Over the next three years I'll map addiction treatment facilities across Poland and work out who can realistically reach them. One of the questions is whether the places with the greatest need are the best served or the worst.
+
+Some first numbers already exist. While preparing the project proposal, I ran a preliminary analysis of data from Poland's National Centre for Addiction Prevention (KCPU), covering 1,069 addiction treatment facilities in 446 municipalities. Regional coverage ranges from 2.13 facilities per 100,000 inhabitants in Podkarpackie, in the south-east, to 4.64 in Lubuskie, in the west. That is a 118% difference between the least and the best served region. Facilities cluster in the largest cities, and Warsaw alone accounts for about 5% of all facilities in the country. At the other end, 52% of municipalities with a facility have only one, so in many smaller places the choice comes down to a single door.
+
+The system also leans heavily toward alcohol. About 76.6% of facilities address alcohol addiction and 23.4% drugs, even though recent Polish survey data point to rising stimulant use, particularly of mephedrone derivatives<sup id="cite-5-1" class="cite"><a href="#ref-5">5</a></sup>. The regions known from earlier research for poor access to primary healthcare, in the north and east of Poland and along its borders, do not consistently match the gaps in addiction treatment. Being underserved in one kind of care does not reliably predict being underserved in the other.
+
+<figure class="post-figure">
+  <a href="/images/post-2-map-1.png" title="Open the full-size map"><img src="/images/post-2-map-1.png" alt="Map of Poland by voivodeship showing addiction treatment facilities per 100,000 inhabitants, from 2.13 in Podkarpackie to 4.64 in Lubuskie, with points for alcohol and illicit drug facilities" loading="lazy"></a>
+  <figcaption>Figure 1. Addiction treatment facilities per 100,000 inhabitants by voivodeship (national average 2.85)</figcaption>
+</figure>
+
+Podkarpackie, the least served region on this measure, had no opioid substitution programme at the end of 2022<sup id="cite-6-1" class="cite"><a href="#ref-6">6</a></sup> and still had none in 2025<sup id="cite-7-1" class="cite"><a href="#ref-7">7</a></sup>. Both facts come from government documents. The explanatory memorandum to the 2026 amendment of the drug law also admits that substitution programmes remain unevenly spread across Poland and that many patients have to travel long distances to stay in treatment<sup id="cite-7-2" class="cite"><a href="#ref-7">7</a></sup>.
+
+These are preliminary findings with clear limits. A count of facilities per 100,000 people says nothing about travel times, waiting lists or opening hours, or about whether a facility treats the substance someone is struggling with. Moving from counts to real accessibility takes statistical and GIS analysis combined with qualitative work, and that is what the project is now doing. Facility locations will be compared with evidence on where substances are used, including wastewater data. The project also looks at the policy and funding rules that decide where facilities end up, and at whether the network serves vulnerable groups in different types of places. A separate strand examines how online treatment fits alongside the physical network.
+
+## Beyond Poland
+
+Similar gaps appear in Slovakia. A 2022 mapping of addiction services there, carried out as a bachelor's thesis at Charles University, found 47 providers offering 112 services, with care concentrated in the west of the country<sup id="cite-8-1" class="cite"><a href="#ref-8">8</a></sup>. Low-threshold harm reduction programmes operated only in western Slovakia, in Bratislava, Nitra, Trnava and Sereď, after the last one in the east, in Košice, closed in 2021. Methadone maintenance in specialised centres was available only in Bratislava and Banská Bystrica, and the Prešov region in the north-east had just two providers. The author notes that the mapping relied largely on public sources and may miss some services, so the numbers are a floor rather than a full count. For a rough comparison, the most recent census of addiction services in neighbouring Czechia, a country with about twice Slovakia's population, counted 383 programmes<sup id="cite-3-2" class="cite"><a href="#ref-3">3</a></sup>.
+
+## A Geographer's Question
+
+None of these gaps show up in the demand-side data that most discussion relies on. This blog will ask where help is and whether the people who need it can reach it. It's a geographer's question, which may be why it has gone largely unasked, yet it affects whether someone who decides to seek help finds anywhere to go. Findings from the project will appear here first, well before they reach a journal.
+
+*AI disclaimer: This post was outlined and written by me. AI helped me with language corrections.*
+
+---
+
+## References
+
+<ol class="references">
+  <li id="ref-1">European Union Drugs Agency. (2026). <em>Wastewater analysis and drugs: A European multi-city study</em>. <a href="https://www.euda.europa.eu/topics/pods/waste-water-analysis" target="_blank" rel="noopener">https://www.euda.europa.eu/topics/pods/waste-water-analysis</a> <a href="#cite-1-1" class="ref-back" title="Back to text">&#8617;</a></li>
+  <li id="ref-2">European Union Drugs Agency. (2026). <em>Opioid agonist treatment: The current situation in Europe (European Drug Report 2026)</em>. <a href="https://www.euda.europa.eu/node/33124" target="_blank" rel="noopener">https://www.euda.europa.eu/node/33124</a> <span class="ref-back">&#8617; <a href="#cite-2-1" title="Back to text">a</a> <a href="#cite-2-2" title="Back to text">b</a> <a href="#cite-2-3" title="Back to text">c</a></span></li>
+  <li id="ref-3">Černíková, T., Dékány, L., Frič, D., Horáčková, K., Orlíková, B., Novák, V., &amp; Drbohlavová, E. (2024). Zpráva o realizaci politiky v oblasti závislostí v krajích v roce 2023 [Report on the implementation of addiction policy in the regions in 2023]. <em>Zaostřeno, 10</em>(2), 1–20. <a href="https://vlada.gov.cz/assets/ppov/zavislosti/vyrocni-zpravy/Zaostreno-2024-02_fin02.pdf" target="_blank" rel="noopener">https://vlada.gov.cz/assets/ppov/zavislosti/vyrocni-zpravy/Zaostreno-2024-02_fin02.pdf</a> <span class="ref-back">&#8617; <a href="#cite-3-1" title="Back to text">a</a> <a href="#cite-3-2" title="Back to text">b</a></span></li>
+  <li id="ref-4">Grigoriev, P., Jasilionis, D., Klüsener, S., Timonin, S., Andreev, E., Meslé, F., &amp; Vallin, J. (2020). Spatial patterns of male alcohol-related mortality in Belarus, Lithuania, Poland and Russia. <em>Drug and Alcohol Review, 39</em>(7), 835–845. <a href="https://doi.org/10.1111/dar.13037" target="_blank" rel="noopener">https://doi.org/10.1111/dar.13037</a> <a href="#cite-4-1" class="ref-back" title="Back to text">&#8617;</a></li>
+  <li id="ref-5">Marek, J., Domek-Gumprecht, M., Macionga, A., Szafoni, S., &amp; Więckiewicz, G. (2025). PolDrugs 2025: Results of the third edition of the nationwide study on psychoactive substance use in the context of psychiatry and harm reduction. <em>Frontiers in Psychiatry, 16</em>, Article 1591658. <a href="https://doi.org/10.3389/fpsyt.2025.1591658" target="_blank" rel="noopener">https://doi.org/10.3389/fpsyt.2025.1591658</a> <a href="#cite-5-1" class="ref-back" title="Back to text">&#8617;</a></li>
+  <li id="ref-6">Ministerstwo Zdrowia. (2025, June 13). <em>Projekt ustawy o zmianie ustawy o przeciwdziałaniu narkomanii oraz niektórych innych ustaw (UD85): Ocena skutków regulacji</em> [Draft act amending the Act on Counteracting Drug Addiction and certain other acts (UD85): Regulatory impact assessment]. <a href="https://www.zpp.pl/storage/library/2025-06/0379de5c72e0be901a1754a91ca70535.pdf" target="_blank" rel="noopener">https://www.zpp.pl/storage/library/2025-06/0379de5c72e0be901a1754a91ca70535.pdf</a> <a href="#cite-6-1" class="ref-back" title="Back to text">&#8617;</a></li>
+  <li id="ref-7">Rada Ministrów. (2026). <em>Uzasadnienie do rządowego projektu ustawy o zmianie ustawy o przeciwdziałaniu narkomanii oraz niektórych innych ustaw</em> [Explanatory memorandum to the government bill amending the Act on Counteracting Drug Addiction and certain other acts] (Sejm Print No. 2499). Sejm Rzeczypospolitej Polskiej. <a href="https://api.sejm.gov.pl/sejm/term10/prints/2499/2499-uzasadnienie.docx" target="_blank" rel="noopener">https://api.sejm.gov.pl/sejm/term10/prints/2499/2499-uzasadnienie.docx</a> <span class="ref-back">&#8617; <a href="#cite-7-1" title="Back to text">a</a> <a href="#cite-7-2" title="Back to text">b</a></span></li>
+  <li id="ref-8">Hužvárová, G. (2022). <em>Mapování dostupnosti a strukturních charakteristik různých typů adiktologických služeb na Slovensku</em> [Mapping of availability and structural characteristics of various types of addiction treatment and harm reduction services in Slovakia] [Bachelor's thesis, Charles University]. Charles University Digital Repository. <a href="http://hdl.handle.net/20.500.11956/179159" target="_blank" rel="noopener">http://hdl.handle.net/20.500.11956/179159</a> <a href="#cite-8-1" class="ref-back" title="Back to text">&#8617;</a></li>
+</ol>

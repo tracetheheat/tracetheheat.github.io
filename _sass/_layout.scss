@@ -223,7 +223,47 @@ h1 /* .post-title */ {
 }
 
 						.footnotes ol li {list-style-type:decimal;}
-						.footnotes ol {font-size:.85em; color:#666666;}	
+						.footnotes ol {font-size:.85em; color:#666666;}
+
+/* Figures in posts: centred, responsive, small caption */
+.post-content .post-figure {
+	margin: $spacing-unit auto;
+	text-align: center;
+	max-width: 100%;
+}
+.post-content .post-figure img {
+	display: block;
+	max-width: 100%;
+	height: auto;
+	margin: 0 auto;
+}
+.post-content .post-figure figcaption {
+	margin-top: 6px;
+	color: #666666;
+}
+
+/* Citation markers and reference list: inconspicuous */
+.post-content sup.cite a {
+	text-decoration: none;
+	padding: 0 1px;
+}
+.post-content sup.cite {
+	scroll-margin-top: 80px;
+}
+.post-content ol.references {
+	font-size: .9em;
+}
+.post-content ol.references li {
+	scroll-margin-top: 80px;
+	margin-bottom: 6px;
+	overflow-wrap: anywhere;
+}
+.post-content .ref-back,
+.post-content .ref-back a {
+	font-size: .85em;
+	color: #999999;
+	text-decoration: none;
+}
 	
 html {
   overflow-y: scroll;
