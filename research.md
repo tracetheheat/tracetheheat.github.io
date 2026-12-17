@@ -13,6 +13,8 @@ Alongside them I work on shared mobility and e-scooter sharing, food waste mitig
 
 ### Articles
 
+Ampleman, L., Štraub, D., & Parol, A. R. (2026). The dynamics of the automotive industry in the context of European and Polish automotive geoeconomics. *Prace Geograficzne*, (183), 165–193. [https://doi.org/10.4467/20833113PG.26.013.23678](https://doi.org/10.4467/20833113PG.26.013.23678)
+
 Poczta-Wajda, A., Sapa, A., Štraub, D., Garbiec, A., Franka, W., & Serchan, M. (2025). Społeczno-przestrzenne uwarunkowania postrzegania pustyń żywnościowych a rzeczywisty dostęp do zdrowej żywności – podejście interdyscyplinarne. *Prace Geograficzne*, (181), 159. [https://doi.org/10.4467/20833113pg.25.023.22400](https://doi.org/10.4467/20833113pg.25.023.22400)
 
 Štraub, D., Kubal-Czerwińska, M., & Bolicki, F. (2025). Food-sharing apps' role in mitigating food waste: Examples from Poland and Czechia. *Urban Planning, 10*, Article 9528. [https://doi.org/10.17645/up.9528](https://doi.org/10.17645/up.9528)
